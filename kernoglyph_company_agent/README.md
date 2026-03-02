@@ -52,6 +52,24 @@ All team member nodes use an LLM-backed summary generator.
 2. `cto -> (enterprise: coo, fast: XFN_Engineering_Sync) -> XFN_Engineering_Sync -> FixRequest routing -> qa`
 3. `qa -> (fail: fix routing loop, pass/max_iter: XFN_PreDeploy_Sync) -> deploy -> ceo -> end`
 
+
+## Web App (Run Everything in Browser)
+Start the website that runs builds, testing evidence, and CEO chat:
+```bash
+python -m kernoglyph.webapp
+```
+Open:
+- `http://localhost:8000/` (create builds)
+- `http://localhost:8000/builds/{build_id}/testing`
+- `http://localhost:8000/builds/{build_id}/chat`
+
+API:
+- `POST /api/builds`
+- `GET /api/builds/{build_id}`
+- `GET /api/builds/{build_id}/testing`
+- `GET/POST /api/builds/{build_id}/chat`
+- `GET /api/builds/{build_id}/ceo-summary`
+
 ## CLI
 ```bash
 python -m kernoglyph "Build a Next.js dashboard. No deploy." --mode fast
