@@ -1,0 +1,9 @@
+workspace/*
+!workspace/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+__pycache__/
+*.pyc
+node_modules/
+.next/
+.venv/
