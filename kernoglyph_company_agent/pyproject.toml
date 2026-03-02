@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kernoglyph-company-agent"
+version = "0.1.0"
+description = "Kernoglyph multi-agent software company simulator"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "langgraph",
+  "langchain-core",
+  "pydantic>=2",
+  "rich",
+  "typer",
+  "python-dotenv"
+]
+
+[project.scripts]
+kernoglyph = "kernoglyph.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kernoglyph*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
