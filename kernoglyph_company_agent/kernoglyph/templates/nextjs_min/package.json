@@ -1,0 +1,9 @@
+{
+  "name": "kernoglyph-nextjs",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "echo 'build ok'",
+    "dev": "echo 'dev server placeholder'"
+  }
+}
